@@ -1,4 +1,4 @@
-FROM denoland/deno:latest AS base
+FROM denoland/deno:alpine AS base
 WORKDIR /usr/src/app
 
 COPY --chown=deno:deno src/ src/
